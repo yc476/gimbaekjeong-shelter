@@ -80,7 +80,7 @@ def run(shelter):
     gu
 
     # [2A-22] 독거노인 (시도 단위만 공개 -> 충북 연도별 추이만 참고, 결과 숫자에는 안 씀)
-    path = os.path.join(DATA, '독거노인 수 (시도별 2022~2024).csv')
+    path = os.path.join(DATA, '독거노인 수 (시도별 2022-2024).csv')
     if os.path.exists(path):
         alone = pd.read_csv(path, encoding='utf-8-sig')
         alone['합계'] = alone[['65-69세', '70-74세', '75-79세', '80-84세', '85세이상']].sum(axis=1)
